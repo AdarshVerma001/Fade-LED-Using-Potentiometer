@@ -1,2 +1,2 @@
-# Fade-LED-Using-Potentiometer
+adarsh_techcode
 Control LED Brightness using Potentiometer
